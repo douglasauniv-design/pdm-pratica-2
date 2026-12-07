@@ -1,0 +1,23 @@
+// Identidade visual do Cadastro de Pets (a mesma da Prática 1)
+export const Colors = {
+  background: "#0f172a",
+  surface: "#1e293b",
+  input: "#0f172a",
+  border: "#334155",
+  text: "#f8fafc",
+  textSecondary: "#cbd5e1",
+  textMuted: "#94a3b8",
+  placeholder: "#64748b",
+  primary: "#16a34a",
+  primaryPressed: "#15803d",
+  primaryText: "#f8fafc",
+  primarySoft: "rgba(22, 163, 74, 0.15)",
+  success: "#4ade80",
+  warning: "#fbbf24",
+  warningSoft: "rgba(251, 191, 36, 0.15)",
+  danger: "#f87171",
+  dangerSoft: "rgba(248, 113, 113, 0.15)",
+  disabled: "#334155",
+  disabledText: "#64748b",
+  white: "#ffffff",
+};
